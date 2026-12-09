@@ -1,7 +1,7 @@
 {
   "symbol": "^GSPC",
-  "price": 7222.54,
-  "time": 1796679459000,
-  "fetchedAt": "2026-12-08T11:54:55.022Z",
-  "regularSessionEnd": 1796763600000
+  "price": 7257.08,
+  "time": 1796765268000,
+  "fetchedAt": "2026-12-09T12:54:38.648Z",
+  "regularSessionEnd": 1796850000000
 }
