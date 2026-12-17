@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T12:31:32.088Z",
-  "asOf": "2026-12-15",
-  "rowCount": 8042,
+  "generatedAt": "2026-12-17T07:22:59.602Z",
+  "asOf": "2026-12-16",
+  "rowCount": 8043,
   "fields": {
     "spx": "S&P 500 index level",
     "eps": "Next-twelve-month S&P 500 operating earnings estimate per index share",
@@ -48264,6 +48264,12 @@
       "spx": 6893.46,
       "eps": 424.4,
       "pe": 16.24
+    },
+    {
+      "date": "2026-12-16",
+      "spx": 6974.08,
+      "eps": 424.4,
+      "pe": 16.43
     }
   ]
 }
